@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products — Exotica / S.R. Electronics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 2 L35 11 V29 L20 38 L5 29 V11 Z' fill='%231B1F24' stroke='%23C17A3D' stroke-width='2'/%3E%3Cpath d='M22 10 L13 21 H19 L17 30 L27 18 H21 L22 10 Z' fill='%23E4A548'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<svg class="icon-sprite" aria-hidden="true">
+  <symbol id="icon-pump" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3c2.8 3.4 5 6.2 5 9a5 5 0 0 1-10 0c0-2.8 2.2-5.6 5-9z"/>
+    <path d="M8.5 20h7M12 17v3"/>
+  </symbol>
+  <symbol id="icon-regulator" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="8"/>
+    <path d="M12 12 L12 6.5"/>
+    <path d="M8 4.5h8" stroke-dasharray="1.5 2"/>
+  </symbol>
+  <symbol id="icon-heat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 12c1.5-2 3-2 4.5 0s3 2 4.5 0 3-2 4.5 0 3-2 4.5 0"/>
+    <path d="M4 17c1.5-2 3-2 4.5 0s3 2 4.5 0 3-2 4.5 0 3-2 4.5 0"/>
+    <path d="M12 3v4"/>
+  </symbol>
+  <symbol id="icon-capacitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M9 4v16M15 4v16"/>
+    <path d="M2 12h7M15 12h7"/>
+  </symbol>
+  <symbol id="icon-fan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/>
+    <path d="M12 12c0-3 1.5-6 4.5-6.5C19 5 20 7.5 18.5 9.5 16.8 11.7 14 12 12 12z"/>
+    <path d="M12 12c3 0 6 1.5 6.5 4.5C19 19 16.5 20 14.5 18.5 12.3 16.8 12 14 12 12z"/>
+    <path d="M12 12c-3 0-6-1.5-6.5-4.5C5 5 7.5 4 9.5 5.5 11.7 7.2 12 10 12 12z"/>
+  </symbol>
+  <symbol id="icon-custom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.7 6.3a3.5 3.5 0 0 1-4.7 4.6l-6 6 1.1 1.1 6-6a3.5 3.5 0 0 1 4.6-4.7l-2.1 2.1 1.1 1.1 2.1-2.1z"/>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 2 L35 11 V29 L20 38 L5 29 V11 Z" fill="#262B32" stroke="#C17A3D" stroke-width="1.5"/>
+        <path d="M22 10 L13 21 H19 L17 30 L27 18 H21 L22 10 Z" fill="#E4A548"/>
+      </svg>
+      <span class="logo-text"><strong>EXOTICA</strong><span>S.R. Electronics</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-copper nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Products</div>
+    <h1>Full product catalog</h1>
+    <p>All specs below are placeholders — swap in your verified datasheet values before publishing.</p>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="wrap">
+
+    <div class="filter-bar">
+      <button class="filter-chip active" data-filter="all">All Products</button>
+      <button class="filter-chip" data-filter="pumps">Submersible Pumps</button>
+      <button class="filter-chip" data-filter="regulators">Fan Regulators</button>
+      <button class="filter-chip" data-filter="heating">Heating Elements</button>
+      <button class="filter-chip" data-filter="capacitors">Capacitors</button>
+      <button class="filter-chip" data-filter="fan-capacitors">Fan Capacitors</button>
+      <button class="filter-chip" data-filter="more">More</button>
+    </div>
+
+    <div id="pumps" class="grid-3" style="margin-bottom:60px;">
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="pumps" style="transition-delay:0ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-pump"></use></svg><div><div class="model">EX-CP1</div><div class="name">Cooler Pump — Standard</div></div></div><span class="plate-badge">Pump</span></div>
+          <div class="plate-specs">
+            <div><span>Voltage</span><span>220–230V AC</span></div>
+            <div><span>Flow Rate</span><span>1200 L/Hr</span></div>
+            <div><span>Head</span><span>2.0 m</span></div>
+            <div><span>Winding</span><span>Copper</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Everyday desert cooler pump, sized for single-tank window and desert coolers.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="pumps" style="transition-delay:90ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-pump"></use></svg><div><div class="model">EX-CP2</div><div class="name">Cooler Pump — High Flow</div></div></div><span class="plate-badge">Pump</span></div>
+          <div class="plate-specs">
+            <div><span>Voltage</span><span>220–230V AC</span></div>
+            <div><span>Flow Rate</span><span>1800–2000 L/Hr</span></div>
+            <div><span>Head</span><span>2.5 m</span></div>
+            <div><span>Winding</span><span>Copper</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Higher-flow variant for larger tower and commercial cooler tanks.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="pumps" style="transition-delay:180ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-pump"></use></svg><div><div class="model">EX-CM1</div><div class="name">Cooler Motor</div></div></div><span class="plate-badge">Motor</span></div>
+          <div class="plate-specs">
+            <div><span>Power</span><span>Placeholder</span></div>
+            <div><span>Speed</span><span>Placeholder</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Cooler blower motor line — add real specs when ready to publish.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="regulators" class="grid-3" style="margin-bottom:60px;">
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="regulators" style="transition-delay:0ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-regulator"></use></svg><div><div class="model">EX-FR3</div><div class="name">Step-Type Regulator</div></div></div><span class="plate-badge">Regulator</span></div>
+          <div class="plate-specs">
+            <div><span>Steps</span><span>5-Step</span></div>
+            <div><span>Load</span><span>Up to 80W</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Classic resistor-coil regulator for ceiling fans, panel or in-line mount.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="regulators" style="transition-delay:90ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-regulator"></use></svg><div><div class="model">EX-FR5</div><div class="name">Electronic Regulator</div></div></div><span class="plate-badge">Regulator</span></div>
+          <div class="plate-specs">
+            <div><span>Type</span><span>Solid State</span></div>
+            <div><span>Load</span><span>Up to 100W</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Stepless electronic regulator with lower standby heat than coil types.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="heating" class="grid-3" style="margin-bottom:60px;">
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="heating" style="transition-delay:180ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-heat"></use></svg><div><div class="model">EX-HE1000</div><div class="name">Immersion Heating Rod</div></div></div><span class="plate-badge">Heat</span></div>
+          <div class="plate-specs">
+            <div><span>Power</span><span>1000W</span></div>
+            <div><span>Sheath</span><span>Nickel-Chrome</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Standard immersion rod for water heating buckets and small tanks.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="heating" style="transition-delay:0ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-heat"></use></svg><div><div class="model">EX-HE1500</div><div class="name">Room Heater Element</div></div></div><span class="plate-badge">Heat</span></div>
+          <div class="plate-specs">
+            <div><span>Power</span><span>1500–2000W</span></div>
+            <div><span>Sheath</span><span>Nickel-Chrome</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Coil element sized for room heaters and small space-heating appliances.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="capacitors" class="grid-3" style="margin-bottom:60px;">
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="capacitors" style="transition-delay:90ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-capacitor"></use></svg><div><div class="model">EX-CAP2</div><div class="name">Motor Run Capacitor 2µF</div></div></div><span class="plate-badge">Capacitor</span></div>
+          <div class="plate-specs">
+            <div><span>Rating</span><span>2 µF</span></div>
+            <div><span>Voltage</span><span>440V AC</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Sized for small submersible cooler pump motors.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="capacitors" style="transition-delay:180ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-capacitor"></use></svg><div><div class="model">EX-CAP4</div><div class="name">Motor Run Capacitor 4µF</div></div></div><span class="plate-badge">Capacitor</span></div>
+          <div class="plate-specs">
+            <div><span>Rating</span><span>4 µF</span></div>
+            <div><span>Voltage</span><span>440V AC</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>For higher-load single-phase motors across the pump range.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="fan-capacitors" class="grid-3" style="margin-bottom:60px;">
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="fan-capacitors" style="transition-delay:0ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-fan"></use></svg><div><div class="model">EX-FC2</div><div class="name">Ceiling Fan Capacitor 2µF</div></div></div><span class="plate-badge">Fan Capacitor</span></div>
+          <div class="plate-specs">
+            <div><span>Rating</span><span>2 µF</span></div>
+            <div><span>Type</span><span>Ceiling Fan</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Standard start capacitor matched to common ceiling fan motors.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="fan-capacitors" style="transition-delay:90ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-fan"></use></svg><div><div class="model">EX-FC2.5</div><div class="name">Table Fan Capacitor 2.5µF</div></div></div><span class="plate-badge">Fan Capacitor</span></div>
+          <div class="plate-specs">
+            <div><span>Rating</span><span>2.5 µF</span></div>
+            <div><span>Type</span><span>Table / Pedestal Fan</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Sized for table and pedestal fan motors needing a slightly higher start rating.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Placeholder Spec</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="more" class="grid-3">
+
+      <div class="led"></div>
+          <div class="plate-card reveal" data-category="more" style="transition-delay:180ms;">
+        <div class="plate">
+          <div class="rivet tl"></div><div class="rivet tr"></div><div class="rivet bl"></div><div class="rivet br"></div>
+          <div class="plate-head"><div class="plate-head-main"><svg class="cat-icon"><use href="#icon-custom"></use></svg><div><div class="model">CUSTOM</div><div class="name">Custom Winding &amp; OEM</div></div></div><span class="plate-badge">Ask</span></div>
+          <div class="plate-specs">
+            <div><span>MOQ</span><span>On Request</span></div>
+            <div><span>Lead Time</span><span>On Request</span></div>
+          </div>
+        </div>
+        <div class="plate-card-body">
+          <p>Not seeing exactly what you need? We take custom winding and OEM spec requests.</p>
+          <div class="plate-card-foot"><span class="plate-tag">Talk to Us</span><a href="contact.html" class="btn btn-outline" style="padding:8px 16px;">Enquire</a></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <h2>Don't see the exact spec you need?</h2>
+      <p>Tell us the model and quantity — we'll confirm availability and pricing.</p>
+    </div>
+    <a href="contact.html" class="btn" style="background:var(--charcoal); color:var(--white);">Contact Us</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>EXOTICA — S.R. ELECTRONICS</h4>
+        <p>Manufacturer of cooler submersible pumps, fan regulators, heating elements and capacitors, based in Faridabad, Haryana.</p>
+      </div>
+      <div>
+        <h4>NAVIGATE</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>PRODUCTS</h4>
+        <a href="products.html#pumps">Submersible Pumps</a>
+        <a href="products.html#regulators">Fan Regulators</a>
+        <a href="products.html#heating">Heating Elements</a>
+        <a href="products.html#capacitors">Capacitors</a>
+      </div>
+      <div>
+        <h4>CONTACT</h4>
+        <p>Adarsh Nagar, Malerna Road,<br>Gali No. 3, Faridabad – 121004,<br>Haryana, India</p>
+        <p>CEO: Kajal Goel</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Exotica / S.R. Electronics. All rights reserved.</span>
+      <span>Placeholder content — replace with verified company details.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
